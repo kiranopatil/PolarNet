@@ -1,0 +1,510 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PolarNet — Asset &amp; Vulnerability Management</title>
+  <meta name="description" content="PolarNet is self-hosted asset inventory, network discovery, vulnerability management and daily reporting — with authorized scanning, copy-ready remediation and full-version editions.">
+  <meta name="theme-color" content="#071120">
+  <meta property="og:title" content="PolarNet — Complete Visibility. Smarter Management. Stronger Security.">
+  <meta property="og:description" content="Self-hosted asset inventory, network discovery, vulnerability management, software licensing, procurement and daily reporting — with authorized scanning and copy-ready remediation.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#top" aria-label="PolarNet home">
+        <img src="assets/img/logo.png" alt="" width="36" height="36">
+        <span class="brand-text">PolarNet<span class="brand-dot">.</span></span>
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+      </button>
+
+      <nav class="nav-links" id="primary-nav" aria-label="Primary navigation">
+        <a href="#features">Features</a>
+        <a href="#tour">Product tour</a>
+        <a href="#how">How it works</a>
+        <a href="#security">Security</a>
+        <a href="#faq">FAQ</a>
+        <a href="contact.html">Contact</a>
+        <a class="btn btn-primary btn-sm nav-cta" href="demo/index.html">Live demo</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============================================================ HERO -->
+    <section class="hero" id="top">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="container hero-layout">
+        <div class="hero-copy reveal">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> Self-hosted Asset &amp; Vulnerability Management</div>
+          <h1>Complete Visibility.<br><span class="grad-text">Smarter Management.</span><br>Stronger Security.</h1>
+          <p class="lead">PolarNet discovers every authorized device on your network, turns services and packages into prioritized findings, and proves remediation with complete daily reports — all from one self-hosted dashboard.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary btn-lg" href="demo/index.html">Open the live demo</a>
+            <a class="btn btn-ghost btn-lg" href="#tour">Explore the product tour</a>
+          </div>
+          <ul class="hero-points" aria-label="Highlights">
+            <li><span class="point-check">✓</span> No cloud dependency</li>
+            <li><span class="point-check">✓</span> NVD + OSV + exposure rules</li>
+            <li><span class="point-check">✓</span> Windows, Linux &amp; Docker</li>
+          </ul>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="glow glow-one" aria-hidden="true"></div>
+          <div class="glow glow-two" aria-hidden="true"></div>
+          <div class="browser-frame hero-frame">
+            <div class="browser-bar">
+              <div class="browser-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+              <div class="browser-url">polarnet.local/#/overview</div>
+              <div class="browser-live"><span class="pulse"></span> Live</div>
+            </div>
+            <img src="assets/img/overview.webp" alt="PolarNet Overview dashboard showing asset, finding and software KPIs, fixes-over-time chart and top risks." width="1920" height="1080" fetchpriority="high">
+          </div>
+          <div class="float-card float-one">
+            <span class="float-label">Open findings</span>
+            <strong>37</strong>
+            <span class="float-meta"><i class="dot red"></i>2 critical · 14 high</span>
+          </div>
+          <div class="float-card float-two">
+            <span class="float-label">Active software</span>
+            <strong>272</strong>
+            <span class="float-meta"><i class="dot green"></i>services &amp; packages</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="live-strip reveal" aria-label="Live product snapshot">
+          <div class="live-title"><span class="pulse"></span> PRODUCT SNAPSHOT</div>
+          <div class="live-stats">
+            <div><strong>9</strong><span>Assets</span></div>
+            <div><strong>37</strong><span>Open findings</span></div>
+            <div><strong>272</strong><span>Active software</span></div>
+            <div><strong>2</strong><span>Scan targets</span></div>
+            <div><strong>21</strong><span>Scans recorded</span></div>
+            <div><strong>3</strong><span>Reports</span></div>
+          </div>
+          <span class="live-note">Captured from the running dashboard</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================ CAPABILITY STRIP -->
+    <section class="cap-strip" aria-label="Core capabilities">
+      <div class="container cap-row">
+        <span>Network discovery</span><i></i>
+        <span>NVD + OSV intelligence</span><i></i>
+        <span>Copy-ready remediation</span><i></i>
+        <span>Authenticated Windows &amp; Linux</span><i></i>
+        <span>Daily reports &amp; delivery</span><i></i>
+        <span>Role-based access</span>
+      </div>
+    </section>
+
+    <!-- ============================================================ FEATURES -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> Everything in one platform</div>
+          <h2>Twelve modules. One source of truth.</h2>
+          <p>From the first authorized scan to board-ready reporting, every workflow shares the same live inventory, findings and access controls.</p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card reveal" style="--accent:#22d3ee">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+            </div>
+            <h3>Overview</h3>
+            <p>One screen for live security posture, remediation trends and the next actions that matter.</p>
+            <ul>
+              <li>Asset, finding, software and report KPIs</li>
+              <li>Fixes over time (24 h / 7 d / 30 d)</li>
+              <li>Highest-priority findings with inline fixes</li>
+              <li>Automation &amp; delivery status</li>
+            </ul>
+          </article>
+
+          <article class="feature-card reveal" style="--accent:#22d3ee">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.5h.01M7 16.5h.01M11 7.5h6M11 16.5h6"/></svg>
+            </div>
+            <h3>Assets</h3>
+            <p>A searchable, risk-ranked inventory of everything discovered across the authorized network.</p>
+            <ul>
+              <li>Hardware, OS, vendor, owner and location</li>
+              <li>Risk score and open-finding counts</li>
+              <li>Search, filters, manual add and CSV export</li>
+              <li>360° detail with CMDB relationships</li>
+            </ul>
+          </article>
+
+          <article class="feature-card reveal" style="--accent:#a78bfa">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2.5"/><path d="M11 18h2"/></svg>
+            </div>
+            <h3>Mobile &amp; tablets</h3>
+            <p>Keep phones and tablets separate from servers and workstations — and classify unknown devices quickly.</p>
+            <ul>
+              <li>Auto-detection from hostname, vendor and model</li>
+              <li>One-click reclassification of unknown assets</li>
+              <li>Same asset detail and findings view</li>
+            </ul>
+          </article>
+
+          <article class="feature-card reveal" style="--accent:#fbbf24">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 7v5c0 5 3.4 7.8 8 9 4.6-1.2 8-4 8-9V7l-8-4Z"/><path d="M12 8v5"/><path d="M12 16.5h.01"/></svg>
+            </div>
+            <h3>Vulnerabilities</h3>
+            <p>One prioritized queue combining external intelligence, built-in rules and scan reconciliation.</p>
+            <ul>
+              <li>NVD services, firmware and Windows apps</li>
+              <li>OSV packages, exposure rules and EOL rules</li>
+              <li>Lifecycle: open, accepted, false positive, resolved</li>
+              <li>Severity, status and source filters + CSV export</li>
+            </ul>
+          </article>
+
+          <article class="feature-card reveal" style="--accent:#34d399">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="m11 12 8.5-8.5 2 2-2 2 2 2-3 3-2-2-2.5 2.5"/></svg>
+            </div>
+            <h3>Software licenses</h3>
+            <p>Reconcile entitlements against what is actually installed and observed in use.</p>
+            <ul>
+              <li>Seat counts, expiry dates, costs and contracts</li>
+              <li>Compliant, over-deployed, expired, unused states</li>
+              <li>Usage telemetry and unlicensed software list</li>
+            </ul>
+          </article>
+
+          <article class="feature-card reveal" style="--accent:#fbbf24">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12l1 18H5L6 3Z"/><path d="M9 8h6M9 12h6M9 16h3"/></svg>
+            </div>
+            <h3>Procurement &amp; contracts</h3>
+            <p>Connect each asset to what it costs, who supports it and when it expires.</p>
+            <ul>
+              <li>Lifecycle: procured → deployed → maintenance → retired</li>
+              <li>Vendors, purchase orders and contracts</li>
+              <li>Renewal (60-day) and warranty-expiry alerts</li>
+            </ul>
+          </article>
+
+          <article class="feature-card reveal" style="--accent:#22d3ee">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="8 6 3 12 8 18"/><polyline points="16 6 21 12 16 18"/><line x1="14" y1="4" x2="10" y2="20"/></svg>
+            </div>
+            <h3>Software</h3>
+            <p>Every open service and installed package, with the source that observed it.</p>
+            <ul>
+              <li>Network services, agent packages, authenticated apps</li>
+              <li>Version, vendor, port/protocol and ecosystem</li>
+              <li>Search, source filter and CSV export</li>
+            </ul>
+          </article>
+
+          <article class="feature-card reveal" style="--accent:#22d3ee">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/><path d="M12 1v3M12 20v3M1 12h3M20 12h3"/></svg>
+            </div>
+            <h3>Targets &amp; scans</h3>
+            <p>Authorized discovery with strict IPv4 scope validation and live scan visibility.</p>
+            <ul>
+              <li>Single IPv4 or canonical CIDR /16 or smaller</li>
+              <li>Network-only or authenticated inside-machine modes</li>
+              <li>Live stage, percent, elapsed time and ETA</li>
+              <li>Scan history with hosts, ports and finding changes</li>
+            </ul>
+          </article>
+
+          <article class="feature-card reveal" style="--accent:#60a5fa">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/><path d="m9 10 2 2 4-4"/></svg>
+            </div>
+            <h3>Windows scanning</h3>
+            <p>Read-only authenticated inventory for managed Windows machines over WinRM.</p>
+            <ul>
+              <li>NTLM or optional Kerberos via pykerberos</li>
+              <li>BIOS, OS, CPU, RAM, disks, NICs, apps, hotfixes</li>
+              <li>NVD application matching and EOL platform findings</li>
+              <li>Encrypted credentials, never returned by the API</li>
+            </ul>
+          </article>
+
+          <article class="feature-card reveal" style="--accent:#34d399">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6"/><path d="M8 17v-3M12 17v-5M16 17v-2"/></svg>
+            </div>
+            <h3>Reports &amp; delivery</h3>
+            <p>Archived full snapshots — generated on demand or delivered on a daily schedule.</p>
+            <ul>
+              <li>Markdown, HTML, JSON, CSV bundle and ZIP</li>
+              <li>SMTP email, Slack webhook and generic webhook</li>
+              <li>Top risks, delivery status and scan activity</li>
+            </ul>
+          </article>
+
+          <article class="feature-card reveal" style="--accent:#a78bfa">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <h3>Users &amp; roles</h3>
+            <p>Least-privilege access with local accounts, built-in roles and custom permission sets.</p>
+            <ul>
+              <li>Administrator, Operator and Viewer roles</li>
+              <li>14 granular permissions, custom roles</li>
+              <li>Session revocation and last-admin safeguards</li>
+            </ul>
+          </article>
+
+          <article class="feature-card reveal" style="--accent:#22d3ee">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><circle cx="9" cy="7" r="2.2"/><line x1="4" y1="12" x2="20" y2="12"/><circle cx="15" cy="12" r="2.2"/><line x1="4" y1="17" x2="20" y2="17"/><circle cx="8" cy="17" r="2.2"/></svg>
+            </div>
+            <h3>Settings &amp; automation</h3>
+            <p>Control schedules, intelligence, delivery channels and credentials in one place.</p>
+            <ul>
+              <li>Daily scan/report times, timezone and retention</li>
+              <li>NVD API key, lookup budgets and OSV toggle</li>
+              <li>Encrypted domain/SSH profiles and agent tokens</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================ PRODUCT TOUR -->
+    <section class="section section-alt" id="tour">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> Product tour</div>
+          <h2>See the real dashboard, screen by screen.</h2>
+          <p>Every image below is a screenshot from the running PolarNet dashboard — not a mockup. Pick a module to explore what the operator sees.</p>
+        </div>
+
+        <div class="tour-tabs reveal" role="tablist" aria-label="Product tour screens — scroll horizontally for more">
+          <button class="tour-tab is-active" type="button" role="tab" aria-selected="true" aria-controls="tour-image" data-tour="overview">Overview</button>
+          <button class="tour-tab" type="button" role="tab" aria-selected="false" aria-controls="tour-image" data-tour="assets" tabindex="-1">Assets</button>
+          <button class="tour-tab" type="button" role="tab" aria-selected="false" aria-controls="tour-image" data-tour="asset" tabindex="-1">Asset detail</button>
+          <button class="tour-tab" type="button" role="tab" aria-selected="false" aria-controls="tour-image" data-tour="vulnerabilities" tabindex="-1">Vulnerabilities</button>
+          <button class="tour-tab" type="button" role="tab" aria-selected="false" aria-controls="tour-image" data-tour="finding" tabindex="-1">Finding detail</button>
+          <button class="tour-tab" type="button" role="tab" aria-selected="false" aria-controls="tour-image" data-tour="software" tabindex="-1">Software</button>
+          <button class="tour-tab" type="button" role="tab" aria-selected="false" aria-controls="tour-image" data-tour="licenses" tabindex="-1">Licenses</button>
+          <button class="tour-tab" type="button" role="tab" aria-selected="false" aria-controls="tour-image" data-tour="procurement" tabindex="-1">Procurement</button>
+          <button class="tour-tab" type="button" role="tab" aria-selected="false" aria-controls="tour-image" data-tour="targets" tabindex="-1">Targets &amp; scans</button>
+          <button class="tour-tab" type="button" role="tab" aria-selected="false" aria-controls="tour-image" data-tour="windows" tabindex="-1">Windows scanning</button>
+          <button class="tour-tab" type="button" role="tab" aria-selected="false" aria-controls="tour-image" data-tour="reports" tabindex="-1">Reports</button>
+          <button class="tour-tab" type="button" role="tab" aria-selected="false" aria-controls="tour-image" data-tour="report" tabindex="-1">Report snapshot</button>
+          <button class="tour-tab" type="button" role="tab" aria-selected="false" aria-controls="tour-image" data-tour="users" tabindex="-1">Users &amp; roles</button>
+          <button class="tour-tab" type="button" role="tab" aria-selected="false" aria-controls="tour-image" data-tour="settings" tabindex="-1">Settings</button>
+        </div>
+
+        <div class="tour-layout reveal">
+          <div class="browser-frame tour-frame">
+            <div class="browser-bar">
+              <div class="browser-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+              <div class="browser-url" id="tour-url">polarnet.local/#/overview</div>
+              <div class="browser-live"><span class="pulse"></span> Live</div>
+            </div>
+            <img id="tour-image" src="assets/img/overview.webp" alt="PolarNet Overview dashboard" width="1920" height="1080" loading="lazy">
+          </div>
+
+          <aside class="tour-detail" aria-live="polite">
+            <div class="tour-badge" id="tour-badge">01 · Dashboard</div>
+            <h3 id="tour-title">Overview</h3>
+            <p id="tour-description">The live posture of your authorized network: assets, open findings, active software and the next scheduled report — with one-click actions to scan or generate a report.</p>
+            <ul class="tour-list" id="tour-list">
+              <li>Fixes over time with 24 h / 7 d / 30 d resolved counts</li>
+              <li>Top risks ranked by severity and CVSS with inline remediation</li>
+              <li>Severity distribution and automation/delivery status</li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================ HOW IT WORKS -->
+    <section class="section" id="how">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> How it works</div>
+          <h2>From discovery to proof in four steps.</h2>
+          <p>PolarNet keeps one continuous data model — scans, agents and authenticated collection all enrich the same assets, findings and reports.</p>
+        </div>
+
+        <div class="steps">
+          <article class="step-card reveal">
+            <div class="step-num">01</div>
+            <span class="step-tag tag-cyan">Discover</span>
+            <h3>Map the authorized estate</h3>
+            <p>Add a single IPv4 address or CIDR /16 or smaller, confirm authorization, and let the worker run Nmap discovery and service/version detection. Optional authenticated WinRM/SSH and the Linux agent add inside-machine detail.</p>
+            <div class="step-modules">Overview · Targets &amp; scans · Windows scanning · Software</div>
+          </article>
+          <article class="step-card reveal">
+            <div class="step-num">02</div>
+            <span class="step-tag tag-blue">Assess</span>
+            <h3>Turn observations into priorities</h3>
+            <p>Services and packages are matched against NVD, OSV, firmware CPE candidates, Windows end-of-life rules and built-in exposure rules. Each finding keeps its evidence, references and remediation steps.</p>
+            <div class="step-modules">Assets · Vulnerabilities · Finding detail · Software</div>
+          </article>
+          <article class="step-card reveal">
+            <div class="step-num">03</div>
+            <span class="step-tag tag-violet">Manage</span>
+            <h3>Own the lifecycle, cost and access</h3>
+            <p>Assign owners and lifecycle stages, link CMDB relationships, track licences and usage, record vendors, purchase orders and contracts, and control who can see or change each module with RBAC.</p>
+            <div class="step-modules">Licences · Procurement · Users &amp; roles · Settings</div>
+          </article>
+          <article class="step-card reveal">
+            <div class="step-num">04</div>
+            <span class="step-tag tag-green">Prove</span>
+            <h3>Report, deliver and re-scan</h3>
+            <p>Generate a full snapshot on demand or let the scheduler deliver it by email, Slack or webhook. After remediation, re-scan to confirm the fix; findings missing from new scans auto-resolve and reopen if they return.</p>
+            <div class="step-modules">Reports · Overview · Scheduler · Delivery channels</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================ SECURITY -->
+    <section class="section" id="security">
+      <div class="container security-layout">
+        <div class="security-copy reveal">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> Security &amp; governance</div>
+          <h2>Self-hosted by design.<br>Guardrails built in.</h2>
+          <p>Your inventory, findings, credentials and reports stay on your server. PolarNet adds defense-in-depth across authentication, API access, scan authorization and sensitive data handling.</p>
+          <div class="security-stats">
+            <div><strong>0</strong><span>cloud dependencies</span></div>
+            <div><strong>14</strong><span>granular permissions</span></div>
+            <div><strong>100%</strong><span>full-version product</span></div>
+          </div>
+        </div>
+
+        <div class="security-card reveal">
+          <h3>Security controls in the box</h3>
+          <ul class="check-grid">
+            <li>Scrypt password hashing</li>
+            <li>HttpOnly SameSite cookie sessions</li>
+            <li>CSRF header on state changes</li>
+            <li>CSP and security response headers</li>
+            <li>Login throttling with bounded memory</li>
+            <li>Role permission checks on every API route</li>
+            <li>Fernet-encrypted credentials at rest</li>
+            <li>Vault key stored separately from DB</li>
+            <li>Hashed agent tokens, shown once</li>
+            <li>Read-only authenticated collectors</li>
+            <li>Authorization required before scanning</li>
+            <li>CSV formula-injection protection</li>
+            <li>Session revocation on role/password change</li>
+            <li>Offline mode: disable NVD/OSV lookups</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================ MOBILE -->
+    <section class="section section-alt mobile-section" id="mobile">
+      <div class="container mobile-layout">
+        <div class="mobile-copy reveal">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> Responsive by default</div>
+          <h2>The dashboard, in your pocket.</h2>
+          <p>PolarNet is a browser-based, self-hosted web app. The same inventory, findings and reports adapt to phones and tablets — no separate mobile app to build or deploy.</p>
+          <ul class="mobile-points">
+            <li><span>✓</span> Review scan status, findings and assets on site</li>
+            <li><span>✓</span> Triage a finding or read the latest daily report</li>
+            <li><span>✓</span> Same role-based access and session controls as desktop</li>
+            <li><span>✓</span> Persistent light/dark theme toggle</li>
+          </ul>
+          <a class="btn btn-primary" href="#tour">Explore the product tour</a>
+        </div>
+
+        <div class="phones reveal" aria-label="PolarNet mobile dashboard screenshots">
+          <div class="phone-glow" aria-hidden="true"></div>
+          <div class="phone phone-left">
+            <div class="phone-notch" aria-hidden="true"></div>
+            <img src="assets/img/mobile-overview.webp" alt="PolarNet Overview on a phone viewport" width="780" height="1688" loading="lazy">
+          </div>
+          <div class="phone phone-right">
+            <div class="phone-notch" aria-hidden="true"></div>
+            <img src="assets/img/mobile-vulnerabilities.webp" alt="PolarNet Vulnerabilities list on a phone viewport" width="780" height="1688" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================ FAQ -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> Frequently asked questions</div>
+          <h2>Good to know before you get started.</h2>
+        </div>
+
+        <div class="faq-list reveal">
+          <details>
+            <summary>Is PolarNet really self-hosted?</summary>
+            <p>Yes. PolarNet runs on your Linux, Windows or Docker host and stores its SQLite database, reports, sessions and settings under a local data directory. Outbound NVD/OSV lookups are optional and can be disabled for fully offline operation; built-in exposure rules still run.</p>
+          </details>
+          <details>
+            <summary>Which networks and devices am I allowed to scan?</summary>
+            <p>Only networks and devices you own or have explicit authorization to test. Every target requires an authorization confirmation. PolarNet accepts a single IPv4 address or a canonical CIDR range of /16 or smaller; host bits must be zero, and disabled or unauthorized targets are never scanned.</p>
+          </details>
+          <details>
+            <summary>What is the difference between the 10, 25, 50 and 100 editions?</summary>
+            <p>Only the asset cap. Every edition is the full product — no evaluation mode, trial clock, watermark or licence activation. Set <code>POLARNET_MAX_ASSETS</code> to the cap; the server rejects additions past the cap for manual assets, agent submissions and scan discoveries, while existing assets remain editable, scannable and reportable. Deleting an asset frees a slot.</p>
+          </details>
+          <details>
+            <summary>Does PolarNet need internet access?</summary>
+            <p>No. Network discovery, authenticated collection, exposure rules, platform EOL rules, dashboards and reports work locally. NVD and OSV lookups enrich findings when enabled; an optional NVD API key raises the rate limit and application lookup budgets are configurable.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="#top" aria-label="PolarNet home">
+          <img src="assets/img/logo.png" alt="" width="34" height="34">
+          <span class="brand-text">PolarNet<span class="brand-dot">.</span></span>
+        </a>
+        <p>Self-hosted asset inventory, vulnerability management and daily reporting for a single site.</p>
+        <span class="version-pill">Version 0.2.2 · Full version</span>
+      </div>
+      <div class="footer-links">
+        <h4>Explore</h4>
+        <a href="#features">All features</a>
+        <a href="#tour">Product tour</a>
+        <a href="#how">How it works</a>
+        <a href="#mobile">Mobile experience</a>
+      </div>
+      <div class="footer-links">
+        <h4>Platform</h4>
+        <a href="demo/index.html">Live demo</a>
+        <a href="#security">Security model</a>
+        <a href="#faq">FAQ</a>
+        <a href="contact.html">Contact us</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 PolarNet · Complete Visibility. Smarter Management. Stronger Security.</span>
+      <span>Self-hosted on your network</span>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
