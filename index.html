@@ -32,12 +32,8 @@
         <a href="#features">Features</a>
         <a href="#tour">Product tour</a>
         <a href="#how">How it works</a>
-        <a href="#deploy">Deploy</a>
         <a href="#security">Security</a>
         <a href="#faq">FAQ</a>
-        <a class="btn btn-primary nav-cta" data-demo-link href="http://192.168.0.8:8000/" target="_blank" rel="noopener">Launch Live Demo
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
-        </a>
       </nav>
     </div>
   </header>
@@ -52,10 +48,7 @@
           <h1>Complete Visibility.<br><span class="grad-text">Smarter Management.</span><br>Stronger Security.</h1>
           <p class="lead">PolarNet discovers every authorized device on your network, turns services and packages into prioritized findings, and proves remediation with complete daily reports — all from one self-hosted dashboard.</p>
           <div class="hero-actions">
-            <a class="btn btn-primary btn-lg" data-demo-link href="http://192.168.0.8:8000/" target="_blank" rel="noopener">Launch Live Demo
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
-            </a>
-            <a class="btn btn-ghost btn-lg" href="#tour">Explore the product tour</a>
+            <a class="btn btn-primary btn-lg" href="#tour">Explore the product tour</a>
           </div>
           <ul class="hero-points" aria-label="Highlights">
             <li><span class="point-check">✓</span> No cloud dependency</li>
@@ -70,7 +63,7 @@
           <div class="browser-frame hero-frame">
             <div class="browser-bar">
               <div class="browser-dots" aria-hidden="true"><span></span><span></span><span></span></div>
-              <div class="browser-url">http://192.168.0.8:8000/#/overview</div>
+              <div class="browser-url">polarnet.local/#/overview</div>
               <div class="browser-live"><span class="pulse"></span> Live</div>
             </div>
             <img src="assets/img/overview.webp" alt="PolarNet Overview dashboard showing asset, finding and software KPIs, fixes-over-time chart and top risks." width="1920" height="1080" fetchpriority="high">
@@ -89,8 +82,8 @@
       </div>
 
       <div class="container">
-        <div class="live-strip reveal" aria-label="Live demo snapshot">
-          <div class="live-title"><span class="pulse"></span> LIVE SNAPSHOT</div>
+        <div class="live-strip reveal" aria-label="Live product snapshot">
+          <div class="live-title"><span class="pulse"></span> PRODUCT SNAPSHOT</div>
           <div class="live-stats">
             <div><strong>9</strong><span>Assets</span></div>
             <div><strong>37</strong><span>Open findings</span></div>
@@ -294,9 +287,9 @@
     <section class="section section-alt" id="tour">
       <div class="container">
         <div class="section-head reveal">
-          <div class="eyebrow"><span class="eyebrow-dot"></span> Live product tour</div>
+          <div class="eyebrow"><span class="eyebrow-dot"></span> Product tour</div>
           <h2>See the real dashboard, screen by screen.</h2>
-          <p>Every image below is a screenshot from the running PolarNet instance — not a mockup. Pick a module to explore what the operator sees.</p>
+          <p>Every image below is a screenshot from the running PolarNet dashboard — not a mockup. Pick a module to explore what the operator sees.</p>
         </div>
 
         <div class="tour-tabs reveal" role="tablist" aria-label="Product tour screens — scroll horizontally for more">
@@ -320,7 +313,7 @@
           <div class="browser-frame tour-frame">
             <div class="browser-bar">
               <div class="browser-dots" aria-hidden="true"><span></span><span></span><span></span></div>
-              <div class="browser-url" id="tour-url">http://192.168.0.8:8000/#/overview</div>
+              <div class="browser-url" id="tour-url">polarnet.local/#/overview</div>
               <div class="browser-live"><span class="pulse"></span> Live</div>
             </div>
             <img id="tour-image" src="assets/img/overview.webp" alt="PolarNet Overview dashboard" width="1920" height="1080" loading="lazy">
@@ -335,9 +328,6 @@
               <li>Top risks ranked by severity and CVSS with inline remediation</li>
               <li>Severity distribution and automation/delivery status</li>
             </ul>
-            <a class="btn btn-ghost btn-sm" id="tour-link" data-demo-link data-route="/#/overview" href="http://192.168.0.8:8000/#/overview" target="_blank" rel="noopener">Open this view live
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
-            </a>
           </aside>
         </div>
       </div>
@@ -385,62 +375,6 @@
       </div>
     </section>
 
-    <!-- ============================================================ DEPLOYMENT / EDITIONS -->
-    <section class="section section-alt" id="deploy">
-      <div class="container">
-        <div class="section-head reveal">
-          <div class="eyebrow"><span class="eyebrow-dot"></span> Deployment &amp; editions</div>
-          <h2>Runs where your data lives.</h2>
-          <p>Choose a native Windows install, a Linux service or Docker Desktop with Linux containers. Every edition is the full product — only the asset cap changes.</p>
-        </div>
-
-        <div class="deploy-grid">
-          <article class="deploy-card reveal">
-            <div class="deploy-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>
-            </div>
-            <h3>Windows native</h3>
-            <p>PowerShell scripts included for the 10 / 25 / 50 / 100 asset editions.</p>
-            <div class="code-line"><code>.\install.ps1</code></div>
-            <div class="code-line"><code>.\start.ps1</code></div>
-            <p class="deploy-note">Requires Python 3.11+ and Nmap for Windows. Use <code>.\stop.ps1</code> to stop.</p>
-          </article>
-
-          <article class="deploy-card reveal">
-            <div class="deploy-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 17l6-6 4 4 6-8"/><path d="M4 21h16"/></svg>
-            </div>
-            <h3>Linux local</h3>
-            <p>Run directly with Python, Uvicorn and a virtual environment.</p>
-            <div class="code-line"><code>python3 -m venv .venv</code></div>
-            <div class="code-line"><code>.venv/bin/uvicorn polarnet.app:app --host 0.0.0.0 --port 8000</code></div>
-            <p class="deploy-note">Nmap must be on <code>PATH</code>. Data lives in <code>./data</code>.</p>
-          </article>
-
-          <article class="deploy-card reveal">
-            <div class="deploy-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 3 7v10l9 5 9-5V7l-9-5Z"/><path d="m3 7 9 5 9-5M12 12v10"/></svg>
-            </div>
-            <h3>Docker Desktop / Linux</h3>
-            <p>Self-contained image with Nmap, non-root runtime and persistent data volume.</p>
-            <div class="code-line"><code>docker compose up -d --build</code></div>
-            <div class="code-line"><code>http://localhost:8080</code></div>
-            <p class="deploy-note">Host port 8080 maps to app port 8000; keep the <code>polarnet-data</code> volume.</p>
-          </article>
-
-          <article class="deploy-card reveal">
-            <div class="deploy-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 7v5c0 5 3.4 7.8 8 9 4.6-1.2 8-4 8-9V7l-8-4Z"/><path d="m9 12 2 2 4-4"/></svg>
-            </div>
-            <h3>Full version, flexible caps</h3>
-            <p>No evaluation edition, trial clock, watermark or licence activation — ever.</p>
-            <div class="chip-row"><span class="chip">10 assets</span><span class="chip">25 assets</span><span class="chip">50 assets</span><span class="chip">100 assets</span></div>
-            <p class="deploy-note">Set <code>POLARNET_MAX_ASSETS</code>. The cap is enforced server-side for manual assets, agent submissions and scan discoveries; existing assets stay editable and reportable.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
     <!-- ============================================================ SECURITY -->
     <section class="section" id="security">
       <div class="container security-layout">
@@ -453,7 +387,6 @@
             <div><strong>14</strong><span>granular permissions</span></div>
             <div><strong>100%</strong><span>full-version product</span></div>
           </div>
-          <a class="btn btn-ghost" href="#deploy">See deployment options</a>
         </div>
 
         <div class="security-card reveal">
@@ -483,7 +416,7 @@
       <div class="container mobile-layout">
         <div class="mobile-copy reveal">
           <div class="eyebrow"><span class="eyebrow-dot"></span> Responsive by default</div>
-          <h2>The live dashboard, in your pocket.</h2>
+          <h2>The dashboard, in your pocket.</h2>
           <p>PolarNet is a browser-based, self-hosted web app. The same inventory, findings and reports adapt to phones and tablets — no separate mobile app to build or deploy.</p>
           <ul class="mobile-points">
             <li><span>✓</span> Review scan status, findings and assets on site</li>
@@ -491,9 +424,7 @@
             <li><span>✓</span> Same role-based access and session controls as desktop</li>
             <li><span>✓</span> Persistent light/dark theme toggle</li>
           </ul>
-          <a class="btn btn-primary" data-demo-link href="http://192.168.0.8:8000/" target="_blank" rel="noopener">Open the live dashboard
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
-          </a>
+          <a class="btn btn-primary" href="#tour">Explore the product tour</a>
         </div>
 
         <div class="phones reveal" aria-label="PolarNet mobile dashboard screenshots">
@@ -515,7 +446,7 @@
       <div class="container">
         <div class="section-head reveal">
           <div class="eyebrow"><span class="eyebrow-dot"></span> Frequently asked questions</div>
-          <h2>Good to know before you deploy.</h2>
+          <h2>Good to know before you get started.</h2>
         </div>
 
         <div class="faq-list reveal">
@@ -535,31 +466,10 @@
             <summary>Does PolarNet need internet access?</summary>
             <p>No. Network discovery, authenticated collection, exposure rules, platform EOL rules, dashboards and reports work locally. NVD and OSV lookups enrich findings when enabled; an optional NVD API key raises the rate limit and application lookup budgets are configurable.</p>
           </details>
-          <details>
-            <summary>Can I try it against the live environment?</summary>
-            <p>Yes. Use the <a data-demo-link href="http://192.168.0.8:8000/" target="_blank" rel="noopener">Launch Live Demo</a> button to open the live instance on this server. The screenshots and live snapshot numbers in this site were captured from that running dashboard.</p>
-          </details>
         </div>
       </div>
     </section>
 
-    <!-- ============================================================ CTA -->
-    <section class="section cta-section" id="demo">
-      <div class="container">
-        <div class="cta-panel reveal">
-          <div class="cta-glow" aria-hidden="true"></div>
-          <img class="cta-logo" src="assets/img/logo.png" alt="" width="56" height="56">
-          <div class="eyebrow eyebrow-center"><span class="eyebrow-dot"></span> Ready for a closer look?</div>
-          <h2>Complete Visibility. Smarter Management. Stronger Security.</h2>
-          <p>See how PolarNet discovers your authorized estate, prioritizes what matters and proves remediation — in one self-hosted platform.</p>
-          <div class="cta-actions">
-            <a class="btn btn-primary btn-xl" data-demo-link href="http://192.168.0.8:8000/" target="_blank" rel="noopener">BOOK YOUR DEMO TODAY</a>
-            <a class="btn btn-ghost btn-lg" href="#tour">Explore the live product tour</a>
-          </div>
-          <p class="cta-note">Live demo on this server: <a data-demo-link href="http://192.168.0.8:8000/" target="_blank" rel="noopener">http://192.168.0.8:8000</a></p>
-        </div>
-      </div>
-    </section>
   </main>
 
   <footer class="site-footer">
@@ -581,16 +491,9 @@
       </div>
       <div class="footer-links">
         <h4>Platform</h4>
-        <a href="#deploy">Deployment options</a>
-        <a href="#deploy">Editions &amp; asset caps</a>
         <a href="#security">Security model</a>
+        <a href="#how">How it works</a>
         <a href="#faq">FAQ</a>
-      </div>
-      <div class="footer-links">
-        <h4>Live environment</h4>
-        <a data-demo-link href="http://192.168.0.8:8000/" target="_blank" rel="noopener">Launch dashboard ↗</a>
-        <a href="#demo">Book a demo</a>
-        <span class="footer-muted">Same server · port 8000</span>
       </div>
     </div>
     <div class="container footer-bottom">
