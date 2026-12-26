@@ -2,10 +2,9 @@
 
 A self-contained static one-page product site for PolarNet, using fresh live dashboard screenshots from the running demo instance.
 
-## Live URL
+## Website
 
-- Website: **http://192.168.0.8:8081/**
-- Live PolarNet dashboard: **http://192.168.0.8:8000/**
+- Website: **https://kiranopatil.github.io/PolarNet**
 
 ## What the site includes
 
