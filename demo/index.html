@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#081226">
+  <title>PolarNet Demo — Asset &amp; Vulnerability Management</title>
+  <script src="./js/theme-init.js?v=1"></script>
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png">
+  <link rel="icon" type="image/png" sizes="64x64" href="./favicon-64.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png">
+  <link rel="stylesheet" href="./styles.css?v=20">
+  <link rel="stylesheet" href="./demo.css">
+</head>
+<body>
+  <!-- Sign-in removed in the public demo: direct read-only access is granted. -->
+
+  <!-- Main application -->
+  <div id="app-view" class="app-shell hidden">
+    <aside class="sidebar">
+      <a class="brand" href="#/overview" aria-label="PolarNet overview">
+        <span class="brand-mark" aria-hidden="true">
+          <img src="./polarnet-logo-128.png" alt="">
+        </span>
+        <span class="brand-text">PolarNet</span>
+      </a>
+      <nav id="nav" class="nav" aria-label="Main navigation"></nav>
+      <div class="sidebar-footer">
+        <div id="sidebar-status" class="sidebar-status"></div>
+        <div class="user-row">
+          <span id="user-avatar" class="avatar">A</span>
+          <span class="user-meta">
+            <span id="user-name" class="user-name"></span>
+            <span id="user-role" class="user-role"></span>
+          </span>
+          <button id="theme-toggle" class="icon-btn theme-toggle" type="button" title="Switch to light mode" aria-label="Switch to light mode"></button>
+          <button id="logout-btn" class="icon-btn" type="button" title="Sign out" aria-label="Sign out"></button>
+        </div>
+      </div>
+    </aside>
+    <main class="main">
+      <header class="topbar">
+        <div class="topbar-titles">
+          <h1 id="page-title">Overview</h1>
+          <p id="page-subtitle"></p>
+        </div>
+        <div id="page-actions" class="page-actions"></div>
+      </header>
+      <div id="view" class="view" aria-live="polite"></div>
+    </main>
+  </div>
+
+  <div id="modal-root"></div>
+  <div id="toast-root" class="toast-stack" aria-live="polite"></div>
+  <script src="./demo-data.js"></script>
+  <script src="./demo-api.js"></script>
+  <script src="./js/core.js?v=15" defer></script>
+  <script src="./js/views-core.js?v=15" defer></script>
+  <script src="./js/views-pages.js?v=19" defer></script>
+  <script src="./js/actions.js?v=16" defer></script>
+  <script src="./js/actions-windows.js?v=1" defer></script>
+  <script src="./js/views-windows.js?v=4" defer></script>
+  <script src="./js/actions-management.js?v=1" defer></script>
+  <script src="./js/views-management.js?v=2" defer></script>
+  <script src="./js/views-users.js?v=1" defer></script>
+  <script src="./js/actions-users.js?v=1" defer></script>
+  <script>
+    // Failsafe: if the dashboard scripts are blocked (for example by browser
+    // file-access settings), show a clear message instead of a blank page.
+    window.setTimeout(function () {
+      var app = document.getElementById("app-view");
+      if (!app || !app.classList.contains("hidden")) return;
+      app.classList.remove("hidden");
+      var view = document.getElementById("view");
+      if (view && !view.innerText.trim()) {
+        view.innerHTML = '<div class="card"><div class="empty"><h3 class="empty-title">Demo could not start</h3><p class="empty-text">Open <strong>demo/index.html</strong> from the website folder in a modern browser, keep the whole <strong>demo</strong> folder together, or run a local web server.</p></div></div>';
+      }
+    }, 3000);
+  </script>
+</body>
+</html>
